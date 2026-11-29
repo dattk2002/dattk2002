@@ -1,70 +1,66 @@
 {
   "version": 2,
   "username": "dattk2002",
-  "generatedAt": "2026-11-28T10:38:33.102Z",
-  "asOf": "2026-11-28",
+  "generatedAt": "2026-11-29T10:41:36.988Z",
+  "asOf": "2026-11-29",
   "since": "2016-07-25",
   "period": {
-    "start": "2025-11-29",
-    "end": "2026-11-28",
-    "total": 2336
+    "start": "2025-11-30",
+    "end": "2026-11-29",
+    "total": 2363
   },
-  "restrictedContributions": 1570,
-  "totalContributions": 3117,
+  "restrictedContributions": 1577,
+  "totalContributions": 3148,
   "streaks": {
-    "current": 49,
+    "current": 51,
     "currentStart": "2026-10-10",
-    "currentEnd": "2026-11-27",
-    "longest": 49,
+    "currentEnd": "2026-11-29",
+    "longest": 51,
     "longestStart": "2026-10-10",
-    "longestEnd": "2026-11-27"
+    "longestEnd": "2026-11-29"
   },
   "languages": {
-    "totalBytes": 14573084,
+    "totalBytes": 14825125,
     "repositoryCount": 37,
     "items": [
       {
         "name": "TypeScript",
-        "bytes": 7100166,
-        "percentage": 48.72109431332448
+        "bytes": 7333656,
+        "percentage": 49.46775153666495
       },
       {
         "name": "JavaScript",
         "bytes": 3519017,
-        "percentage": 24.14737333566457
+        "percentage": 23.73684538916198
       },
       {
         "name": "Dart",
         "bytes": 1072112,
-        "percentage": 7.356795582870449
+        "percentage": 7.23172317265453
       },
       {
         "name": "C#",
         "bytes": 631172,
-        "percentage": 4.33108050430506
+        "percentage": 4.2574480822252765
       },
       {
         "name": "CSS",
         "bytes": 613631,
-        "percentage": 4.210714767032153
+        "percentage": 4.139128675137647
       },
       {
         "name": "SCSS",
         "bytes": 591584,
-        "percentage": 4.059429013103884
+        "percentage": 3.9904149206161836
       },
       {
         "name": "Other",
-        "bytes": 1045402,
-        "percentage": 7.173512483699401
+        "bytes": 1063953,
+        "percentage": 7.176688223539431
       }
     ]
   },
   "days": [
-    {
-      "date": "2025-11-29",
-      "count": 4
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1519,7 +1515,11 @@
     },
     {
       "date": "2026-11-28",
-      "count": 0
+      "count": 20
+    },
+    {
+      "date": "2026-11-29",
+      "count": 11
     }
   ]
 }
