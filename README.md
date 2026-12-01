@@ -85,23 +85,23 @@ Languages, frameworks, and services used across my web, mobile, and AI projects.
 
 <!-- PROFILE-STATS:START -->
 <details>
-<summary>Activity in numbers · updated 2026-11-30</summary>
+<summary>Activity in numbers · updated 2026-12-02</summary>
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
-| All-time contributions | 3,163 | Since 2016-07-25 |
-| Contributions | 2,378 | 2025-12-01 to 2026-11-30 |
-| Current streak | 52 days | Oct 10 – Nov 30, 2026 |
-| Longest streak | 52 days | Oct 10 – Nov 30, 2026 |
+| All-time contributions | 3,188 | Since 2016-07-25 |
+| Contributions | 2,394 | 2025-12-03 to 2026-12-02 |
+| Current streak | 53 days | Oct 10 – Dec 1, 2026 |
+| Longest streak | 53 days | Oct 10 – Dec 1, 2026 |
 | Active days | 200 | Days with at least one contribution in the past 12 months |
-| Contributions in the last 30 days | 774 | 2026-11-01 to 2026-11-30 |
+| Contributions in the last 30 days | 698 | 2026-11-03 to 2026-12-02 |
 | Most contributions in a day | 81 | 2026-10-12; past 12 months |
 
-**Languages by public code volume:** TypeScript 49.4% · JavaScript 23.7% · Dart 7.2% · C# 4.3% · CSS 4.1% · SCSS 4.0% · Other 7.3%.
+**Languages by public code volume:** TypeScript 51.1% · JavaScript 22.9% · Dart 7.0% · C# 4.1% · CSS 4.0% · SCSS 3.8% · Other 7.2%.
 
 Language shares measure code bytes across 37 original public repositories, including archives. Forks and this generated profile repository are excluded. These are code proportions, not proficiency scores.
 
-These statistics use GitHub's contribution calendar, including private counts when shared. The owner primarily works in private repositories; 1,577 contributions in this period have restricted details. Private repository names and content remain private.
+These statistics use GitHub's contribution calendar, including private counts when shared. The owner primarily works in private repositories; 1,568 contributions in this period have restricted details. Private repository names and content remain private.
 
 Streaks use GitHub's daily calendar buckets and UTC+7 to determine today. A day still in progress does not break yesterday's streak. [Data sources and update method](./docs/profile-cards.md).
 
