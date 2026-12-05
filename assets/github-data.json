@@ -1,70 +1,66 @@
 {
   "version": 2,
   "username": "dattk2002",
-  "generatedAt": "2026-12-04T03:21:38.956Z",
-  "asOf": "2026-12-04",
+  "generatedAt": "2026-12-05T10:56:00.645Z",
+  "asOf": "2026-12-05",
   "since": "2016-07-25",
   "period": {
-    "start": "2025-12-05",
-    "end": "2026-12-04",
-    "total": 2417
+    "start": "2025-12-06",
+    "end": "2026-12-05",
+    "total": 2432
   },
-  "restrictedContributions": 1561,
-  "totalContributions": 3219,
+  "restrictedContributions": 1564,
+  "totalContributions": 3238,
   "streaks": {
-    "current": 56,
+    "current": 57,
     "currentStart": "2026-10-10",
-    "currentEnd": "2026-12-04",
-    "longest": 56,
+    "currentEnd": "2026-12-05",
+    "longest": 57,
     "longestStart": "2026-10-10",
-    "longestEnd": "2026-12-04"
+    "longestEnd": "2026-12-05"
   },
   "languages": {
-    "totalBytes": 15421905,
+    "totalBytes": 15522127,
     "repositoryCount": 37,
     "items": [
       {
         "name": "TypeScript",
-        "bytes": 7857426,
-        "percentage": 50.94977566001088
+        "bytes": 7956829,
+        "percentage": 51.261202797786666
       },
       {
         "name": "JavaScript",
         "bytes": 3519017,
-        "percentage": 22.81830292690819
+        "percentage": 22.67097157496521
       },
       {
         "name": "Dart",
         "bytes": 1072112,
-        "percentage": 6.951877864634752
+        "percentage": 6.906991548258818
       },
       {
         "name": "C#",
         "bytes": 631172,
-        "percentage": 4.092698016230809
+        "percentage": 4.066272618436893
       },
       {
         "name": "CSS",
         "bytes": 613631,
-        "percentage": 3.9789572040548817
+        "percentage": 3.9532661986337305
       },
       {
         "name": "SCSS",
         "bytes": 591584,
-        "percentage": 3.8359982116346845
+        "percentage": 3.811230252142635
       },
       {
         "name": "Other",
-        "bytes": 1136963,
-        "percentage": 7.372390116525812
+        "bytes": 1137782,
+        "percentage": 7.330065009776045
       }
     ]
   },
   "days": [
-    {
-      "date": "2025-12-05",
-      "count": 4
-    },
     {
       "date": "2025-12-06",
       "count": 0
@@ -1515,11 +1511,15 @@
     },
     {
       "date": "2026-12-03",
-      "count": 15
+      "count": 16
     },
     {
       "date": "2026-12-04",
-      "count": 1
+      "count": 14
+    },
+    {
+      "date": "2026-12-05",
+      "count": 5
     }
   ]
 }
