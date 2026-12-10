@@ -20,29 +20,23 @@ I built the bilingual Next.js frontend and backend foundations with FastAPI, SQL
 
 ### HuntingAlice | [app.huntingalice.com](https://app.huntingalice.com)
 
-A B2B prospecting platform for company research, competitor analysis, campaign planning, and lead discovery. Research results include source evidence and relevant decision-makers for sales teams to review.
+A B2B prospecting web app that turns a company website into a researched business profile, campaign ideas, company prospects, and decision-maker records with supporting sources.
 
-I build frontend and backend workflows with Next.js, NestJS/Fastify, PostgreSQL, Drizzle, and Inngest. Shared contracts and WebSocket updates connect the research interfaces to background workflows and saved campaign data.
+My full-stack work spans the Next.js/React frontend and NestJS/Fastify backend, connecting research interfaces, shared API contracts, background workflows, and persistent workspace data.
+
+- **Company and competitor research:** Build a company profile, review source-backed findings, compare competitors, and turn that context into campaign proposals.
+- **Campaigns and prospect review:** Create and manage campaigns, discover relevant companies and decision-makers, inspect cited evidence, and organize results with saved lead views.
+- **Outreach drafts:** Generate email sequences and LinkedIn/WhatsApp message drafts for review, with editable drafts and writing-style preferences. Users stay in control of sending.
+- **Workspace access and billing:** Better Auth sessions, workspace membership and role checks, Polar checkout and subscription management, and credit usage tracking.
+- **Asynchronous delivery:** Inngest jobs, schema-validated REST/WebSocket contracts, live research progress, reconnectable streams, and idempotent requests that support retries without duplicate work.
+
+**Stack:** Next.js, React, TypeScript, NestJS, Fastify, PostgreSQL, Drizzle, Inngest, Zod, Better Auth, Polar, and external research providers.
 
 ### OathFront | [oathfront.vercel.app](https://oathfront.vercel.app)
 
 A tactical PvE card game with hero abilities, deck building, tutorials, and deterministic bots. Players combine hero powers and card effects in turn-based battles.
 
 I built the TypeScript game rules and bot engine, Next.js client, and server-authoritative Fastify API with PostgreSQL persistence. The interface supports direct card interaction, keyboard controls, and reduced motion.
-
-## Selected systems
-
-### TapMood
-
-A real-time social check-in product built across Flutter and ASP.NET Core. The system includes SignalR, Firebase notifications, Gemini-assisted features, and resumable media uploads with background video processing.
-
-### HabiStride | [habi-stride-ui.onrender.com](https://habi-stride-ui.onrender.com)
-
-A gamified habit tracker built with Next.js and NestJS, including Google OAuth, HttpOnly authentication, streak logic, leaderboards, and daily timezone-aware snapshots.
-
-### Portfolio | [dattk.dev](https://dattk.dev)
-
-A bilingual Next.js portfolio with project case studies, a project explorer, GitHub activity, a contact form, and a publishing system backed by Neon PostgreSQL.
 
 ## Tech stack
 
