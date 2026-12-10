@@ -111,6 +111,15 @@ Streaks use GitHub's daily calendar buckets and UTC+7 to determine today. A day 
 
 ## Start a conversation
 
-For full-stack roles and product collaborations:
+<p align="center">
+  <strong>Explore my work or connect with me.</strong><br />
+  Projects, CV and contact details are available through my portfolio.
+</p>
 
-**[Portfolio](https://dattk.dev)** · **[CV](https://dattk.dev/api/cv)** · **[LinkedIn](https://www.linkedin.com/in/kimdat0705)** · **[Email](mailto:kimdat0705@gmail.com)**
+<p align="center">
+  <a href="https://dattk.dev"><img src="https://img.shields.io/badge/Portfolio-c7f36b?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyMDBiIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE4IDE4IDAgMCAxIDAgMjAgMTggMTggMCAwIDEgMC0yMCIvPjwvc3ZnPg%3D%3D&amp;logoWidth=18" alt="Portfolio - projects, CV and contact details" width="189" height="44" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kimdat0705"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1VjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNhMi4wNjIgMi4wNjIgMCAxIDEgMC00LjEyNCAyLjA2MiAyLjA2MiAwIDAgMSAwIDQuMTI0ek03LjExOSAyMC40NTJIMy41NTVWOWgzLjU2NHYxMS40NTJ6Ii8%2BPC9zdmc%2B&amp;logoWidth=18" alt="LinkedIn - connect with Tran Kim Dat" width="175" height="44" /></a>
+</p>
