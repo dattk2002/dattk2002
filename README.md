@@ -18,7 +18,7 @@ An AI learning platform that turns a learning goal into a researched syllabus, s
 
 I built the bilingual Next.js frontend and backend foundations with FastAPI, SQLAlchemy, and PostgreSQL. My work includes authentication, Polar billing, Exa/Gemini/Tavily research integrations, Redis, automated checks, and Docker deployments on Render and Neon. Another developer is responsible for core lesson generation.
 
-### HuntingAlice | [main.ha-internal.dev](https://main.ha-internal.dev)
+### HuntingAlice | [app.huntingalice.com](https://app.huntingalice.com)
 
 A B2B prospecting platform for company research, competitor analysis, campaign planning, and lead discovery. Research results include source evidence and relevant decision-makers for sales teams to review.
 
