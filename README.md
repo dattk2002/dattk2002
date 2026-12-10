@@ -117,7 +117,7 @@ Streaks use GitHub's daily calendar buckets and UTC+7 to determine today. A day 
 </p>
 
 <p align="center">
-  <a href="https://dattk.dev"><img src="https://img.shields.io/badge/Portfolio-c7f36b?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyMDBiIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE4IDE4IDAgMCAxIDAgMjAgMTggMTggMCAwIDEgMC0yMCIvPjwvc3ZnPg%3D%3D&amp;logoWidth=18" alt="Portfolio - projects, CV and contact details" width="189" height="44" /></a>
+  <a href="https://dattk.dev"><img src="https://img.shields.io/badge/Portfolio-c7f36b?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyMDBiIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3Qgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiB4PSIzIiB5PSIzIiByeD0iMiIvPjxwYXRoIGQ9Ik0zIDloMTgiLz48cGF0aCBkPSJNOSAyMVY5Ii8%2BPC9zdmc%2B&amp;logoWidth=18" alt="Portfolio - projects, CV and contact details" width="189" height="44" /></a>
 </p>
 
 <p align="center">
