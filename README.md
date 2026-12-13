@@ -83,15 +83,15 @@ Languages, frameworks, and services used across my web, mobile, and AI projects.
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
-| All-time contributions | 3,341 | Since 2016-07-25 |
-| Contributions | 2,512 | 2025-12-14 to 2026-12-13 |
-| Current streak | 64 days | Oct 10 – Dec 12, 2026 |
-| Longest streak | 64 days | Oct 10 – Dec 12, 2026 |
-| Active days | 203 | Days with at least one contribution in the past 12 months |
-| Contributions in the last 30 days | 508 | 2026-11-14 to 2026-12-13 |
+| All-time contributions | 3,352 | Since 2016-07-25 |
+| Contributions | 2,523 | 2025-12-14 to 2026-12-13 |
+| Current streak | 65 days | Oct 10 – Dec 13, 2026 |
+| Longest streak | 65 days | Oct 10 – Dec 13, 2026 |
+| Active days | 204 | Days with at least one contribution in the past 12 months |
+| Contributions in the last 30 days | 519 | 2026-11-14 to 2026-12-13 |
 | Most contributions in a day | 81 | 2026-10-12; past 12 months |
 
-**Languages by public code volume:** TypeScript 51.2% · JavaScript 22.7% · Dart 6.9% · C# 4.1% · CSS 3.9% · SCSS 3.8% · Other 7.4%.
+**Languages by public code volume:** TypeScript 51.2% · JavaScript 22.6% · Dart 6.9% · C# 4.1% · CSS 3.9% · SCSS 3.8% · Other 7.4%.
 
 Language shares measure code bytes across 37 original public repositories, including archives. Forks and this generated profile repository are excluded. These are code proportions, not proficiency scores.
 
