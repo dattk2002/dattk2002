@@ -1,70 +1,66 @@
 {
   "version": 2,
   "username": "dattk2002",
-  "generatedAt": "2026-12-14T17:43:02.705Z",
-  "asOf": "2026-12-15",
+  "generatedAt": "2026-12-15T21:52:44.419Z",
+  "asOf": "2026-12-16",
   "since": "2016-07-25",
   "period": {
-    "start": "2025-12-16",
-    "end": "2026-12-15",
-    "total": 2530
+    "start": "2025-12-17",
+    "end": "2026-12-16",
+    "total": 2522
   },
-  "restrictedContributions": 1601,
-  "totalContributions": 3363,
+  "restrictedContributions": 1591,
+  "totalContributions": 3365,
   "streaks": {
-    "current": 66,
+    "current": 67,
     "currentStart": "2026-10-10",
-    "currentEnd": "2026-12-14",
-    "longest": 66,
+    "currentEnd": "2026-12-15",
+    "longest": 67,
     "longestStart": "2026-10-10",
-    "longestEnd": "2026-12-14"
+    "longestEnd": "2026-12-15"
   },
   "languages": {
-    "totalBytes": 16365628,
+    "totalBytes": 16368013,
     "repositoryCount": 37,
     "items": [
       {
         "name": "TypeScript",
         "bytes": 8786374,
-        "percentage": 53.687973354887454
+        "percentage": 53.68015042510047
       },
       {
         "name": "JavaScript",
         "bytes": 3519016,
-        "percentage": 21.50248068696172
+        "percentage": 21.499347538396993
       },
       {
         "name": "Dart",
         "bytes": 1072112,
-        "percentage": 6.550998226282548
+        "percentage": 6.5500436735967895
       },
       {
         "name": "C#",
         "bytes": 631172,
-        "percentage": 3.856692819853903
+        "percentage": 3.856130857178571
       },
       {
         "name": "CSS",
         "bytes": 613631,
-        "percentage": 3.7495108650887095
+        "percentage": 3.748964520006185
       },
       {
         "name": "SCSS",
         "bytes": 591584,
-        "percentage": 3.6147955947672767
+        "percentage": 3.6142688791852744
       },
       {
         "name": "Other",
-        "bytes": 1151739,
-        "percentage": 7.037548452158389
+        "bytes": 1154124,
+        "percentage": 7.051094106535717
       }
     ]
   },
   "days": [
-    {
-      "date": "2025-12-16",
-      "count": 10
-    },
     {
       "date": "2025-12-17",
       "count": 2
@@ -1519,6 +1515,10 @@
     },
     {
       "date": "2026-12-15",
+      "count": 2
+    },
+    {
+      "date": "2026-12-16",
       "count": 0
     }
   ]
