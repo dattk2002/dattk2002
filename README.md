@@ -83,19 +83,19 @@ Languages, frameworks, and services used across my web, mobile, and AI projects.
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
-| All-time contributions | 3,365 | Since 2016-07-25 |
-| Contributions | 2,522 | 2025-12-17 to 2026-12-16 |
-| Current streak | 67 days | Oct 10 – Dec 15, 2026 |
-| Longest streak | 67 days | Oct 10 – Dec 15, 2026 |
-| Active days | 204 | Days with at least one contribution in the past 12 months |
-| Contributions in the last 30 days | 477 | 2026-11-17 to 2026-12-16 |
+| All-time contributions | 3,373 | Since 2016-07-25 |
+| Contributions | 2,530 | 2025-12-17 to 2026-12-16 |
+| Current streak | 68 days | Oct 10 – Dec 16, 2026 |
+| Longest streak | 68 days | Oct 10 – Dec 16, 2026 |
+| Active days | 205 | Days with at least one contribution in the past 12 months |
+| Contributions in the last 30 days | 485 | 2026-11-17 to 2026-12-16 |
 | Most contributions in a day | 81 | 2026-10-12; past 12 months |
 
-**Languages by public code volume:** TypeScript 53.7% · JavaScript 21.5% · Dart 6.6% · C# 3.9% · CSS 3.7% · SCSS 3.6% · Other 7.1%.
+**Languages by public code volume:** TypeScript 53.7% · JavaScript 21.5% · Dart 6.5% · C# 3.9% · CSS 3.7% · SCSS 3.6% · Other 7.1%.
 
 Language shares measure code bytes across 37 original public repositories, including archives. Forks and this generated profile repository are excluded. These are code proportions, not proficiency scores.
 
-These statistics use GitHub's contribution calendar, including private counts when shared. The owner primarily works in private repositories; 1,591 contributions in this period have restricted details. Private repository names and content remain private.
+These statistics use GitHub's contribution calendar, including private counts when shared. The owner primarily works in private repositories; 1,592 contributions in this period have restricted details. Private repository names and content remain private.
 
 Streaks use GitHub's daily calendar buckets and UTC+7 to determine today. A day still in progress does not break yesterday's streak. [Data sources and update method](./docs/profile-cards.md).
 
