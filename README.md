@@ -79,23 +79,23 @@ Languages, frameworks, and services used across my web, mobile, and AI projects.
 
 <!-- PROFILE-STATS:START -->
 <details>
-<summary>Activity in numbers · updated 2026-12-16</summary>
+<summary>Activity in numbers · updated 2026-12-17</summary>
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
 | All-time contributions | 3,373 | Since 2016-07-25 |
-| Contributions | 2,530 | 2025-12-17 to 2026-12-16 |
+| Contributions | 2,528 | 2025-12-18 to 2026-12-17 |
 | Current streak | 68 days | Oct 10 – Dec 16, 2026 |
 | Longest streak | 68 days | Oct 10 – Dec 16, 2026 |
-| Active days | 205 | Days with at least one contribution in the past 12 months |
-| Contributions in the last 30 days | 485 | 2026-11-17 to 2026-12-16 |
+| Active days | 204 | Days with at least one contribution in the past 12 months |
+| Contributions in the last 30 days | 458 | 2026-11-18 to 2026-12-17 |
 | Most contributions in a day | 81 | 2026-10-12; past 12 months |
 
 **Languages by public code volume:** TypeScript 53.7% · JavaScript 21.5% · Dart 6.5% · C# 3.9% · CSS 3.7% · SCSS 3.6% · Other 7.1%.
 
 Language shares measure code bytes across 37 original public repositories, including archives. Forks and this generated profile repository are excluded. These are code proportions, not proficiency scores.
 
-These statistics use GitHub's contribution calendar, including private counts when shared. The owner primarily works in private repositories; 1,592 contributions in this period have restricted details. Private repository names and content remain private.
+These statistics use GitHub's contribution calendar, including private counts when shared. The owner primarily works in private repositories; 1,590 contributions in this period have restricted details. Private repository names and content remain private.
 
 Streaks use GitHub's daily calendar buckets and UTC+7 to determine today. A day still in progress does not break yesterday's streak. [Data sources and update method](./docs/profile-cards.md).
 
