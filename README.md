@@ -79,16 +79,16 @@ Languages, frameworks, and services used across my web, mobile, and AI projects.
 
 <!-- PROFILE-STATS:START -->
 <details>
-<summary>Activity in numbers · updated 2026-12-17</summary>
+<summary>Activity in numbers · updated 2026-12-18</summary>
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
-| All-time contributions | 3,373 | Since 2016-07-25 |
-| Contributions | 2,528 | 2025-12-18 to 2026-12-17 |
-| Current streak | 68 days | Oct 10 – Dec 16, 2026 |
-| Longest streak | 68 days | Oct 10 – Dec 16, 2026 |
-| Active days | 204 | Days with at least one contribution in the past 12 months |
-| Contributions in the last 30 days | 458 | 2026-11-18 to 2026-12-17 |
+| All-time contributions | 3,388 | Since 2016-07-25 |
+| Contributions | 2,535 | 2025-12-19 to 2026-12-18 |
+| Current streak | 70 days | Oct 10 – Dec 18, 2026 |
+| Longest streak | 70 days | Oct 10 – Dec 18, 2026 |
+| Active days | 205 | Days with at least one contribution in the past 12 months |
+| Contributions in the last 30 days | 453 | 2026-11-19 to 2026-12-18 |
 | Most contributions in a day | 81 | 2026-10-12; past 12 months |
 
 **Languages by public code volume:** TypeScript 53.7% · JavaScript 21.5% · Dart 6.5% · C# 3.9% · CSS 3.7% · SCSS 3.6% · Other 7.1%.
