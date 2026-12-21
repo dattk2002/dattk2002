@@ -1,70 +1,66 @@
 {
   "version": 2,
   "username": "dattk2002",
-  "generatedAt": "2026-12-20T08:27:28.969Z",
-  "asOf": "2026-12-20",
+  "generatedAt": "2026-12-21T09:15:10.865Z",
+  "asOf": "2026-12-21",
   "since": "2016-07-25",
   "period": {
-    "start": "2025-12-21",
-    "end": "2026-12-20",
-    "total": 2545
+    "start": "2025-12-22",
+    "end": "2026-12-21",
+    "total": 2557
   },
   "restrictedContributions": 1585,
-  "totalContributions": 3403,
+  "totalContributions": 3415,
   "streaks": {
-    "current": 71,
+    "current": 73,
     "currentStart": "2026-10-10",
-    "currentEnd": "2026-12-19",
-    "longest": 71,
+    "currentEnd": "2026-12-21",
+    "longest": 73,
     "longestStart": "2026-10-10",
-    "longestEnd": "2026-12-19"
+    "longestEnd": "2026-12-21"
   },
   "languages": {
-    "totalBytes": 16374368,
+    "totalBytes": 16378504,
     "repositoryCount": 37,
     "items": [
       {
         "name": "TypeScript",
         "bytes": 8786374,
-        "percentage": 53.65931680538755
+        "percentage": 53.64576642653077
       },
       {
         "name": "JavaScript",
         "bytes": 3519016,
-        "percentage": 21.49100350010455
+        "percentage": 21.485576460463054
       },
       {
         "name": "Dart",
         "bytes": 1072112,
-        "percentage": 6.547501558533435
+        "percentage": 6.545848143395758
       },
       {
         "name": "C#",
         "bytes": 631172,
-        "percentage": 3.8546342674111145
+        "percentage": 3.8536608715912024
       },
       {
         "name": "CSS",
         "bytes": 613631,
-        "percentage": 3.7475095221995742
+        "percentage": 3.746563178175492
       },
       {
         "name": "SCSS",
         "bytes": 591584,
-        "percentage": 3.6128661576434586
+        "percentage": 3.6119538145852634
       },
       {
         "name": "Other",
-        "bytes": 1160479,
-        "percentage": 7.087168188720322
+        "bytes": 1164615,
+        "percentage": 7.110631105258454
       }
     ]
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
     {
       "date": "2025-12-22",
       "count": 5
@@ -1519,7 +1515,11 @@
     },
     {
       "date": "2026-12-20",
-      "count": 0
+      "count": 5
+    },
+    {
+      "date": "2026-12-21",
+      "count": 7
     }
   ]
 }
