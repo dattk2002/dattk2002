@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="./assets/profile-masthead-mobile.svg" />
-    <source media="(max-width: 1100px)" srcset="./assets/profile-masthead-wide.svg" />
-    <img src="./assets/profile-masthead.svg" width="100%" alt="Tran Kim Dat — I build digital products from interface to infrastructure." />
+    <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/profile-masthead-mobile.svg" />
+    <source media="(max-width: 1100px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/profile-masthead-wide.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/profile-masthead.svg" width="100%" alt="Tran Kim Dat — I build digital products from interface to infrastructure." />
   </picture>
 </p>
 
@@ -58,10 +58,10 @@ Languages, frameworks, and services used across my web, mobile, and AI projects.
 <p>
   <a href="https://github.com/dattk2002?tab=overview">
     <picture>
-      <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="./assets/github-stats-mobile.svg" />
-      <source media="(max-width: 1100px)" srcset="./assets/github-stats-wide.svg" />
-      <source media="(max-width: 1439px)" srcset="./assets/github-stats-tablet.svg" />
-      <img src="./assets/github-stats.svg" width="100%" alt="GitHub stats, including shared private contributions, and most used languages. Detailed numbers and data scope are available below." />
+      <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats-mobile.svg?v=2026-12-24" />
+      <source media="(max-width: 1100px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats-wide.svg?v=2026-12-24" />
+      <source media="(max-width: 1439px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats-tablet.svg?v=2026-12-24" />
+      <img src="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats.svg?v=2026-12-24" width="100%" alt="GitHub stats, including shared private contributions, and most used languages. Detailed numbers and data scope are available below." />
     </picture>
   </a>
 </p>

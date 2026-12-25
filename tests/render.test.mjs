@@ -62,3 +62,26 @@ test('README without one unambiguous marker pair is rejected', () => {
   assert.throws(() => updateReadme('No markers', snapshot), /marker/i);
   assert.throws(() => updateReadme('<!-- PROFILE-STATS:START --><!-- PROFILE-STATS:START --><!-- PROFILE-STATS:END -->', snapshot), /marker/i);
 });
+
+test('daily updates refresh every stats image URL without changing other images', () => {
+  const prefix = 'https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/';
+  const readme = `<picture>
+<source srcset="${prefix}github-stats-mobile.svg?v=2026-10-14">
+<source srcset="${prefix}github-stats-wide.svg?v=2026-10-14">
+<source srcset="${prefix}github-stats-tablet.svg?v=2026-10-14">
+<img src="${prefix}github-stats.svg">
+</picture>
+<img src="${prefix}profile-masthead.svg">
+<!-- PROFILE-STATS:START --><!-- PROFILE-STATS:END -->`;
+  const output = updateReadme(readme, snapshot);
+  const urls = [...output.matchAll(/(?:src|srcset)="([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(urls, [
+    `${prefix}github-stats-mobile.svg?v=2026-10-15`,
+    `${prefix}github-stats-wide.svg?v=2026-10-15`,
+    `${prefix}github-stats-tablet.svg?v=2026-10-15`,
+    `${prefix}github-stats.svg?v=2026-10-15`,
+    `${prefix}profile-masthead.svg`,
+  ]);
+  assert.equal(updateReadme(output, snapshot), output);
+  assert.match(updateReadme(output, { ...snapshot, asOf: '2026-10-16' }), /github-stats\.svg\?v=2026-10-16/);
+});
