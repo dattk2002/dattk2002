@@ -252,5 +252,5 @@ Streaks use GitHub's daily calendar buckets and UTC+7 to determine today. A day 
 `;
   const updated = readme.slice(0, readme.indexOf(start) + start.length) + body + readme.slice(readme.indexOf(end));
   // A new URL each day keeps browsers and GitHub's image proxy from reusing last week's stats.
-  return updated.replace(/(https:\/\/cdn\.jsdelivr\.net\/gh\/dattk2002\/dattk2002@master\/assets\/github-stats(?:-(?:wide|tablet|mobile))?\.svg)(?:\?v=[^"\s<>]+)?/g, `$1?v=${snapshot.asOf}`);
+  return updated.replace(/(https:\/\/cdn\.jsdelivr\.net\/gh\/dattk2002\/dattk2002@master\/assets\/github-(?:stats|activity)(?:-(?:wide|tablet|mobile))?\.svg)(?:\?v=[^"\s<>]+)?/g, `$1?v=${snapshot.asOf}`);
 }

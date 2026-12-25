@@ -44,10 +44,10 @@ Languages, frameworks, and services used across my web, mobile, and AI projects.
 
 <p>
   <picture>
-    <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="./assets/how-i-ship-mobile.svg" />
-    <source media="(max-width: 1100px)" srcset="./assets/how-i-ship-wide.svg" />
-    <source media="(max-width: 1439px)" srcset="./assets/how-i-ship-tablet.svg" />
-    <img src="./assets/how-i-ship.svg" width="100%" alt="Tech stack — TypeScript, JavaScript, Python, C#, Dart, PHP, SQL, React, Next.js, Vite, Tailwind CSS, shadcn/ui, Ant Design, Radix UI, GSAP (UI motion), Three.js (3D game rendering), PixiJS (2D game rendering), Flutter, React Native, Expo (Mobile + push), FastAPI, NestJS, Fastify (API server), ASP.NET Core, Laravel, Strapi (Headless CMS), SignalR (Real-time chat), PostgreSQL, MongoDB, Redis (Cache + limits), SQLAlchemy (Python ORM), Drizzle ORM (TypeScript ORM), TypeORM (NestJS ORM), EF Core (.NET ORM), Firebase (Push messaging), Gemini Grounded Search (API key from Google AI Studio), Exa (Web research), Tavily (Source search), Langfuse (AI tracing), OpenTelemetry (Distributed tracing), Inngest (Durable workflows), Docker (App containers), GitHub Actions (CI checks), Render (App hosting), Neon (Postgres + Auth), Vercel (Hosting + storage), Cloudinary (Media delivery), FFmpeg (Video processing), Resend (Contact emails), Upstash (Rate limiting), Zod (Schema validation), Pytest (API tests), Vitest (Frontend tests), Playwright (Browser tests)." />
+    <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/how-i-ship-mobile.svg" />
+    <source media="(max-width: 1100px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/how-i-ship-wide.svg" />
+    <source media="(max-width: 1439px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/how-i-ship-tablet.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/how-i-ship.svg" width="100%" alt="Tech stack — TypeScript, JavaScript, Python, C#, Dart, PHP, SQL, React, Next.js, Vite, Tailwind CSS, shadcn/ui, Ant Design, Radix UI, GSAP (UI motion), Three.js (3D game rendering), PixiJS (2D game rendering), Flutter, React Native, Expo (Mobile + push), FastAPI, NestJS, Fastify (API server), ASP.NET Core, Laravel, Strapi (Headless CMS), SignalR (Real-time chat), PostgreSQL, MongoDB, Redis (Cache + limits), SQLAlchemy (Python ORM), Drizzle ORM (TypeScript ORM), TypeORM (NestJS ORM), EF Core (.NET ORM), Firebase (Push messaging), Gemini Grounded Search (API key from Google AI Studio), Exa (Web research), Tavily (Source search), Langfuse (AI tracing), OpenTelemetry (Distributed tracing), Inngest (Durable workflows), Docker (App containers), GitHub Actions (CI checks), Render (App hosting), Neon (Postgres + Auth), Vercel (Hosting + storage), Cloudinary (Media delivery), FFmpeg (Video processing), Resend (Contact emails), Upstash (Rate limiting), Zod (Schema validation), Pytest (API tests), Vitest (Frontend tests), Playwright (Browser tests)." />
   </picture>
 </p>
 
@@ -69,10 +69,10 @@ Languages, frameworks, and services used across my web, mobile, and AI projects.
 <p>
   <a href="https://github.com/dattk2002?tab=overview">
     <picture>
-      <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="./assets/github-activity-mobile.svg" />
-      <source media="(max-width: 1100px)" srcset="./assets/github-activity-wide.svg" />
-      <source media="(max-width: 1439px)" srcset="./assets/github-activity-tablet.svg" />
-      <img src="./assets/github-activity.svg" width="100%" alt="All-time contributions, current streak, longest streak and the past twelve months of GitHub activity. Text equivalent below." />
+      <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity-mobile.svg?v=2026-12-24" />
+      <source media="(max-width: 1100px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity-wide.svg?v=2026-12-24" />
+      <source media="(max-width: 1439px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity-tablet.svg?v=2026-12-24" />
+      <img src="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity.svg?v=2026-12-24" width="100%" alt="All-time contributions, current streak, longest streak and the past twelve months of GitHub activity. Text equivalent below." />
     </picture>
   </a>
 </p>

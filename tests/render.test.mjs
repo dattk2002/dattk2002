@@ -63,7 +63,7 @@ test('README without one unambiguous marker pair is rejected', () => {
   assert.throws(() => updateReadme('<!-- PROFILE-STATS:START --><!-- PROFILE-STATS:START --><!-- PROFILE-STATS:END -->', snapshot), /marker/i);
 });
 
-test('daily updates refresh every stats image URL without changing other images', () => {
+test('daily updates refresh stats and activity image URLs without changing static images', () => {
   const prefix = 'https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/';
   const readme = `<picture>
 <source srcset="${prefix}github-stats-mobile.svg?v=2026-10-14">
@@ -71,7 +71,14 @@ test('daily updates refresh every stats image URL without changing other images'
 <source srcset="${prefix}github-stats-tablet.svg?v=2026-10-14">
 <img src="${prefix}github-stats.svg">
 </picture>
+<picture>
+<source srcset="${prefix}github-activity-mobile.svg?v=2026-10-14">
+<source srcset="${prefix}github-activity-wide.svg?v=2026-10-14">
+<source srcset="${prefix}github-activity-tablet.svg?v=2026-10-14">
+<img src="${prefix}github-activity.svg">
+</picture>
 <img src="${prefix}profile-masthead.svg">
+<img src="${prefix}how-i-ship.svg">
 <!-- PROFILE-STATS:START --><!-- PROFILE-STATS:END -->`;
   const output = updateReadme(readme, snapshot);
   const urls = [...output.matchAll(/(?:src|srcset)="([^"]+)"/g)].map(match => match[1]);
@@ -80,8 +87,14 @@ test('daily updates refresh every stats image URL without changing other images'
     `${prefix}github-stats-wide.svg?v=2026-10-15`,
     `${prefix}github-stats-tablet.svg?v=2026-10-15`,
     `${prefix}github-stats.svg?v=2026-10-15`,
+    `${prefix}github-activity-mobile.svg?v=2026-10-15`,
+    `${prefix}github-activity-wide.svg?v=2026-10-15`,
+    `${prefix}github-activity-tablet.svg?v=2026-10-15`,
+    `${prefix}github-activity.svg?v=2026-10-15`,
     `${prefix}profile-masthead.svg`,
+    `${prefix}how-i-ship.svg`,
   ]);
   assert.equal(updateReadme(output, snapshot), output);
   assert.match(updateReadme(output, { ...snapshot, asOf: '2026-10-16' }), /github-stats\.svg\?v=2026-10-16/);
+  assert.match(updateReadme(output, { ...snapshot, asOf: '2026-10-16' }), /github-activity\.svg\?v=2026-10-16/);
 });
