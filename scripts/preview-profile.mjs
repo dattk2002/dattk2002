@@ -26,7 +26,9 @@ async function renderMarkdown(markdown) {
 
 async function buildPreview() {
   const markdown = await readFile(join(directory, 'README.md'), 'utf8');
-  let html = await renderMarkdown(markdown);
+  // Localize before rendering so GitHub does not wrap the CDN URLs in its image proxy.
+  const previewMarkdown = markdown.replaceAll('https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/', './assets/');
+  let html = await renderMarkdown(previewMarkdown);
   // GitHub may absolutize relative paths. The preview deliberately loads the working-tree images.
   html = html.replace(/(?:https:\/\/github\.com\/dattk2002\/dattk2002\/(?:raw|blob)\/[^/]+\/|https:\/\/raw\.githubusercontent\.com\/dattk2002\/dattk2002\/[^/]+\/|\.\/)(assets|docs)\//g, '../$1/');
   const output = `<!doctype html>
