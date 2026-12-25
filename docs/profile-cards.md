@@ -2,9 +2,9 @@
 
 These cards extend the existing GitHub profile masthead. They are standalone SVGs with no browser JavaScript, remote fonts or third-party card host. English labels, dark charcoal, lime highlights, steel details and fine grid lines match the profile's visual system.
 
-The README serves the masthead and GitHub stats SVGs through jsDelivr's GitHub CDN because the GitHub Raw URLs returned HTTP 503 HTML responses, which Chrome blocked as images (`ERR_BLOCKED_BY_ORB`). The SVG source remains in this repository; the CDN does not generate cards. All responsive variants of those two images use the same delivery route. The preview converts their URLs back to local assets before Markdown rendering.
+The README serves all four SVG sections (masthead, technology stack, GitHub stats and contribution history) through jsDelivr's GitHub CDN because the GitHub Raw URLs returned HTTP 503 HTML responses, which Chrome blocked as images (`ERR_BLOCKED_BY_ORB`). The SVG source remains in this repository; the CDN does not generate cards. Every responsive variant uses the same delivery route. The preview converts their URLs back to local assets before Markdown rendering.
 
-Daily updates set the stats image URLs' `v` parameter to the snapshot date, changing GitHub's image-proxy cache key each day. This does not purge jsDelivr's shared branch cache, so updated numbers can still appear after a delay. At the time of the fix, its response advertised a 12-hour shared-cache lifetime and a 7-day browser-cache lifetime. For an urgent refresh, use [jsDelivr's cache purge tool](https://www.jsdelivr.com/tools/purge) for the four stats URLs.
+Daily updates set the stats and contribution-history image URLs' `v` parameter to the snapshot date, changing GitHub's image-proxy cache key each day. This does not purge jsDelivr's shared branch cache, so updated numbers can still appear after a delay. At the time of the fix, its response advertised a 12-hour shared-cache lifetime and a 7-day browser-cache lifetime. For an urgent refresh, use [jsDelivr's cache purge tool](https://www.jsdelivr.com/tools/purge) for all eight stats and contribution-history URLs.
 
 ## Preview before publishing
 
