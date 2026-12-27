@@ -1,23 +1,23 @@
 {
   "version": 2,
   "username": "dattk2002",
-  "generatedAt": "2026-12-26T08:49:44.205Z",
-  "asOf": "2026-12-26",
+  "generatedAt": "2026-12-27T09:01:31.496Z",
+  "asOf": "2026-12-27",
   "since": "2016-07-25",
   "period": {
-    "start": "2025-12-27",
-    "end": "2026-12-26",
-    "total": 2621
+    "start": "2025-12-28",
+    "end": "2026-12-27",
+    "total": 2667
   },
-  "restrictedContributions": 1609,
-  "totalContributions": 3505,
+  "restrictedContributions": 1655,
+  "totalContributions": 3556,
   "streaks": {
-    "current": 78,
+    "current": 79,
     "currentStart": "2026-10-10",
-    "currentEnd": "2026-12-26",
-    "longest": 78,
+    "currentEnd": "2026-12-27",
+    "longest": 79,
     "longestStart": "2026-10-10",
-    "longestEnd": "2026-12-26"
+    "longestEnd": "2026-12-27"
   },
   "languages": {
     "totalBytes": 16373210,
@@ -61,10 +61,6 @@
     ]
   },
   "days": [
-    {
-      "date": "2025-12-27",
-      "count": 5
-    },
     {
       "date": "2025-12-28",
       "count": 0
@@ -1519,7 +1515,11 @@
     },
     {
       "date": "2026-12-26",
-      "count": 11
+      "count": 39
+    },
+    {
+      "date": "2026-12-27",
+      "count": 23
     }
   ]
 }
