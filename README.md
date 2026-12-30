@@ -58,10 +58,10 @@ Languages, frameworks, and services used across my web, mobile, and AI projects.
 <p>
   <a href="https://github.com/dattk2002?tab=overview">
     <picture>
-      <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats-mobile.svg?v=2026-12-29" />
-      <source media="(max-width: 1100px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats-wide.svg?v=2026-12-29" />
-      <source media="(max-width: 1439px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats-tablet.svg?v=2026-12-29" />
-      <img src="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats.svg?v=2026-12-29" width="100%" alt="GitHub stats, including shared private contributions, and most used languages. Detailed numbers and data scope are available below." />
+      <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats-mobile.svg?v=2026-12-30" />
+      <source media="(max-width: 1100px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats-wide.svg?v=2026-12-30" />
+      <source media="(max-width: 1439px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats-tablet.svg?v=2026-12-30" />
+      <img src="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-stats.svg?v=2026-12-30" width="100%" alt="GitHub stats, including shared private contributions, and most used languages. Detailed numbers and data scope are available below." />
     </picture>
   </a>
 </p>
@@ -69,33 +69,33 @@ Languages, frameworks, and services used across my web, mobile, and AI projects.
 <p>
   <a href="https://github.com/dattk2002?tab=overview">
     <picture>
-      <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity-mobile.svg?v=2026-12-29" />
-      <source media="(max-width: 1100px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity-wide.svg?v=2026-12-29" />
-      <source media="(max-width: 1439px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity-tablet.svg?v=2026-12-29" />
-      <img src="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity.svg?v=2026-12-29" width="100%" alt="All-time contributions, current streak, longest streak and the past twelve months of GitHub activity. Text equivalent below." />
+      <source media="(max-width: 479px), (min-width: 768px) and (max-width: 879px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity-mobile.svg?v=2026-12-30" />
+      <source media="(max-width: 1100px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity-wide.svg?v=2026-12-30" />
+      <source media="(max-width: 1439px)" srcset="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity-tablet.svg?v=2026-12-30" />
+      <img src="https://cdn.jsdelivr.net/gh/dattk2002/dattk2002@master/assets/github-activity.svg?v=2026-12-30" width="100%" alt="All-time contributions, current streak, longest streak and the past twelve months of GitHub activity. Text equivalent below." />
     </picture>
   </a>
 </p>
 
 <!-- PROFILE-STATS:START -->
 <details>
-<summary>Activity in numbers · updated 2026-12-29</summary>
+<summary>Activity in numbers · updated 2026-12-30</summary>
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
-| All-time contributions | 3,598 | Since 2016-07-25 |
-| Contributions | 2,699 | 2025-12-30 to 2026-12-29 |
-| Current streak | 81 days | Oct 10 – Dec 29, 2026 |
-| Longest streak | 81 days | Oct 10 – Dec 29, 2026 |
+| All-time contributions | 3,603 | Since 2016-07-25 |
+| Contributions | 2,703 | 2025-12-31 to 2026-12-30 |
+| Current streak | 82 days | Oct 10 – Dec 30, 2026 |
+| Longest streak | 82 days | Oct 10 – Dec 30, 2026 |
 | Active days | 208 | Days with at least one contribution in the past 12 months |
-| Contributions in the last 30 days | 450 | 2026-11-30 to 2026-12-29 |
+| Contributions in the last 30 days | 434 | 2026-12-01 to 2026-12-30 |
 | Most contributions in a day | 81 | 2026-10-12; past 12 months |
 
 **Languages by public code volume:** TypeScript 53.6% · JavaScript 21.5% · Dart 6.5% · C# 3.9% · CSS 3.7% · SCSS 3.6% · Other 7.2%.
 
 Language shares measure code bytes across 37 original public repositories, including archives. Forks and this generated profile repository are excluded. These are code proportions, not proficiency scores.
 
-These statistics use GitHub's contribution calendar, including private counts when shared. The owner primarily works in private repositories; 1,683 contributions in this period have restricted details. Private repository names and content remain private.
+These statistics use GitHub's contribution calendar, including private counts when shared. The owner primarily works in private repositories; 1,682 contributions in this period have restricted details. Private repository names and content remain private.
 
 Streaks use GitHub's daily calendar buckets and UTC+7 to determine today. A day still in progress does not break yesterday's streak. [Data sources and update method](./docs/profile-cards.md).
 
