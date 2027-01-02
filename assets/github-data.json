@@ -1,20 +1,20 @@
 {
   "version": 2,
   "username": "dattk2002",
-  "generatedAt": "2027-01-01T09:56:26.975Z",
-  "asOf": "2027-01-01",
+  "generatedAt": "2027-01-02T09:22:09.949Z",
+  "asOf": "2027-01-02",
   "since": "2016-07-25",
   "period": {
-    "start": "2026-01-02",
-    "end": "2027-01-01",
+    "start": "2026-01-03",
+    "end": "2027-01-02",
     "total": 2730
   },
   "restrictedContributions": 1707,
   "totalContributions": 3633,
   "streaks": {
-    "current": 83,
-    "currentStart": "2026-10-10",
-    "currentEnd": "2026-12-31",
+    "current": 0,
+    "currentStart": null,
+    "currentEnd": null,
     "longest": 83,
     "longestStart": "2026-10-10",
     "longestEnd": "2026-12-31"
@@ -61,10 +61,6 @@
     ]
   },
   "days": [
-    {
-      "date": "2026-01-02",
-      "count": 0
-    },
     {
       "date": "2026-01-03",
       "count": 0
@@ -1519,6 +1515,10 @@
     },
     {
       "date": "2027-01-01",
+      "count": 0
+    },
+    {
+      "date": "2027-01-02",
       "count": 0
     }
   ]
